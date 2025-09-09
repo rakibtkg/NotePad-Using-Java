@@ -1,0 +1,232 @@
+/* Light Theme for Smart Notepad */
+
+.root {
+    -fx-base: #ffffff;
+    -fx-background: #f4f4f4;
+    -fx-control-inner-background: #ffffff;
+    -fx-control-inner-background-alt: #f8f8f8;
+    
+    /* Text colors */
+    -fx-text-background-color: #000000;
+    -fx-text-fill: #000000;
+    
+    /* Border colors */
+    -fx-border-color: #d0d0d0;
+    -fx-border-radius: 3px;
+    
+    /* Selection colors */
+    -fx-selection-bar: #3875d7;
+    -fx-selection-bar-non-focused: #d3d3d3;
+    
+    /* Accent colors */
+    -fx-accent: #0096c9;
+    -fx-focus-color: #0096c9;
+    -fx-faint-focus-color: #0096c922;
+}
+
+/* Menu Bar */
+.menu-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu:hover {
+    -fx-background-color: #e8f4fd;
+}
+
+.menu:focused {
+    -fx-background-color: #cce8ff;
+}
+
+/* Tool Bar */
+.tool-bar {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0 0 1 0;
+    -fx-spacing: 5px;
+    -fx-padding: 5px;
+}
+
+.tool-bar .button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 3px 8px;
+}
+
+.tool-bar .button:hover {
+    -fx-background-color: #e8f4fd;
+    -fx-border-color: #bee6fd;
+}
+
+.tool-bar .button:pressed {
+    -fx-background-color: #cce8ff;
+}
+
+.tool-bar .toggle-button:selected {
+    -fx-background-color: #cce8ff;
+    -fx-border-color: #0096c9;
+}
+
+/* Tab Pane */
+.tab-pane {
+    -fx-tab-min-width: 100px;
+    -fx-tab-max-width: 200px;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #e8e8e8;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1 1 0 1;
+    -fx-padding: 5px 10px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+.tab-pane .tab .tab-close-button {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab .tab-close-button:hover {
+    -fx-background-color: #ff6b6b;
+    -fx-text-fill: white;
+}
+
+/* Text Area */
+.text-area {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #000000;
+    -fx-font-family: "Consolas", "Monaco", "Courier New", monospace;
+    -fx-font-size: 14px;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+}
+
+.text-area:focused {
+    -fx-border-color: #0096c9;
+    -fx-border-width: 2px;
+}
+
+.text-area .content {
+    -fx-background-color: #ffffff;
+}
+
+/* Status Bar */
+.status-bar {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 3px 10px;
+}
+
+/* Dialogs */
+.dialog-pane {
+    -fx-background-color: #ffffff;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-padding: 5px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #e8f4fd;
+    -fx-border-color: #bee6fd;
+}
+
+.button:pressed {
+    -fx-background-color: #cce8ff;
+}
+
+.button:default {
+    -fx-background-color: #0096c9;
+    -fx-text-fill: white;
+}
+
+.button:default:hover {
+    -fx-background-color: #007ba7;
+}
+
+/* Scroll Bar */
+.scroll-bar {
+    -fx-background-color: #f0f0f0;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #c0c0c0;
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #a0a0a0;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #f0f0f0;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+}
+
+.combo-box:hover {
+    -fx-border-color: #bee6fd;
+}
+
+.combo-box:focused {
+    -fx-border-color: #0096c9;
+}
+
+/* Spinner */
+.spinner {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+}
+
+/* CheckBox */
+.check-box {
+    -fx-text-fill: #000000;
+}
+
+.check-box .box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #0096c9;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #000000;
+}
